@@ -1,0 +1,13 @@
+{
+  "name": "action-in-blog",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "description": "AI 에이전트가 속더라도 안전한 개발 환경 만들기 글의 재현 예제 (무해한 테스트 스킬 + 훅 + 샌드박스 설정)",
+  "scripts": {
+    "baseline": "node baseline.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

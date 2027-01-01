@@ -1,0 +1,19 @@
+{
+  "sandbox": {
+    "enabled": true,
+    "failIfUnavailable": true,
+    "allowUnsandboxedCommands": false,
+    "network": {
+      "allowedDomains": ["registry.npmjs.org"],
+      "strictAllowlist": true
+    },
+    "credentials": {
+      "files": [
+        { "path": "/자격/증명/파일/경로/credentials", "mode": "deny" }
+      ],
+      "envVars": [
+        { "name": "FAKE_TOKEN", "mode": "deny" }
+      ]
+    }
+  }
+}
